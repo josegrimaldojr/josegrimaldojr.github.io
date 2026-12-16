@@ -1,852 +1,496 @@
 <!DOCTYPE html>
-<!--[if IE 8 ]><html class="no-js oldie ie8" lang="en"> <![endif]-->
-<!--[if IE 9 ]><html class="no-js oldie ie9" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jose Grimaldo Jr is a senior data engineering and analytics professional specializing in SQL, Snowflake, ETL/ELT, data warehousing, Python, and enterprise business intelligence.">
+  <meta name="author" content="Jose Grimaldo Jr">
+  <title>Jose Grimaldo Jr | Senior Data Engineer | SQL, ETL/ELT &amp; Analytics</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/vendor.css">
+  <script src="js/modernizr.js" defer></script>
+  <script src="js/pace.min.js" defer></script>
+  <style>
+    /* Custom styles: consolidated from repeated inline blocks. */
+    html { scroll-behavior: smooth; }
+    #engineering-focus.grey-section { background: #06182b; }
+    #engineering-focus h1, #engineering-focus h3,
+    #engineering-focus p { color: #fff; }
+    .button-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 350px;
+      background: #06182b url("images/elt.gif") center / contain no-repeat;
+    }
+    .button-section .col-twelve { text-align: center; }
+    .expandable-section {
+      margin: 15px 0;
+      padding: 15px 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #f8f9fa;
+    }
+    .expandable-section summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      list-style: none;
+      font-size: 16px;
+      font-weight: 700;
+      color: #222;
+    }
+    .expandable-section summary::-webkit-details-marker { display: none; }
+    .expandable-section summary::after { content: "+"; font-size: 22px; color: #007bff; }
+    .expandable-section[open] summary::after { content: "−"; }
+    .expandable-section ul { margin: 15px 0 0; padding-left: 22px; color: #444; line-height: 1.8; }
+    .expandable-section li { margin-bottom: 8px; }
+    .intro-info img, .folio-item img { max-width: 100%; height: auto; object-fit: contain; }
+    .profile-copy, .skills-list { text-align: left; }
+    .skills-list { padding-left: 20px; }
+    .social-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    @media (max-width: 600px) { .button-section { min-height: 250px; padding: 30px 10px; } }
 
-   <!--- basic page needs
-   ================================================== -->
-   <meta charset="utf-8">
-	<title>© Jose Grimaldo Jr</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
-
-   <!-- mobile specific metas
-   ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
- 	<!-- CSS
-   ================================================== -->
-   <link rel="stylesheet" href="css/base.css">
-   <link rel="stylesheet" href="css/main.css">
-   <link rel="stylesheet" href="css/vendor.css">
-
-   <!-- script
-   ================================================== -->
-	<script src="js/modernizr.js"></script>
-	<script src="js/pace.min.js"></script>
-
-   <!-- favicons
-	================================================== -->
-	<!--- <link rel="icon" type="image/png" href="favicon.png"> -->
-
+    /* Full-width, responsive skills cards */
+    .skills-section { padding-top: 15px; padding-bottom: 45px; }
+    .skills-heading { text-align: center; margin-bottom: 30px; }
+    .skills-heading h3 { margin-bottom: 8px; }
+    .skills-heading p { max-width: 650px; margin: 0 auto; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .skill-card { padding: 24px; border: 1px solid #e4e9f0; border-radius: 12px; background: #f8fafc; box-shadow: 0 3px 12px rgba(6,24,43,.05); }
+    .skill-card-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .skill-card-heading i { color: #0a76a8; font-size: 22px; flex-shrink: 0; }
+    .skill-card-heading h4 { margin: 0; font-size: 18px; line-height: 1.35; }
+    .skill-experience { display: inline-block; padding: 4px 10px; margin-bottom: 12px; border-radius: 99px; background: #e4f2fa; color: #125477; font-size: 12px; font-weight: 700; }
+    .skill-card p { margin: 0; line-height: 1.7; overflow-wrap: anywhere; }
+    @media (max-width: 700px) { .skills-grid { grid-template-columns: 1fr; } .skill-card { padding: 20px; } }
+  </style>
 </head>
-
 <body id="top">
+  <!-- Navigation -->
+  <header>
+    <div class="row">
+      <div class="top-bar">
+        <a class="menu-toggle" href="#main-nav-wrap"><span>Menu</span></a>
+        <div class="logo"><a href="index.html">MENU</a></div>
+        <nav id="main-nav-wrap" aria-label="Main navigation">
+          <ul class="main-navigation">
+            <li class="current"><a class="smoothscroll" href="#intro">Home</a></li>
+            <li><a class="smoothscroll" href="#about">About</a></li>
+            <li><a class="smoothscroll" href="#engineering-focus">Data Engineering</a></li>
+            <li><a class="smoothscroll" href="#resume">Resume</a></li>
+            <li><a class="smoothscroll" href="#portfolio">Portfolio</a></li>
+            <li><a class="smoothscroll" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
 
-	<!-- header
-   ================================================== -->
-   <header>
-   	<div class="row">
+  <!-- Introduction -->
+  <section id="intro">
+    <div class="intro-overlay"></div>
+    <div class="intro-content"><div class="row"><div class="col-twelve">
+      <h5>Hello, World.</h5>
+      <h1>I'm Jose Grimaldo Jr</h1>
+      <p class="intro-position"><span>SENIOR DATA ENGINEER | SQL | ETL/ELT | ANALYTICS</span></p>
+      <a class="button stroke smoothscroll" href="#about">More About Me</a>
+    </div></div></div>
+    <ul class="intro-social">
+      <li><a href="https://linkedin.com/in/josegrimaldojr" aria-label="Linkedin"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+      <li><a href="https://facebook.com/joegrimaldo" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+      <li><a href="https://www.instagram.com/joegrimaldo/" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+      <li><a href="https://josegrimaldojr.github.io" aria-label="Github"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+    </ul>
+  </section>
 
-   		<div class="top-bar">
-   			<a class="menu-toggle" href="#"><span>Menu</span></a>
-
-	   		<div class="logo">
-		         <a href="index.html">MENU</a>
-		      </div>
-
-		   	<nav id="main-nav-wrap">
-					<ul class="main-navigation">
-						<li class="current"><a class="smoothscroll"  href="#intro" title="">Home</a></li>
-						<li><a class="smoothscroll"  href="#about" title="">About</a></li>
-						<li><a class="smoothscroll"  href="#resume" title="">Resume</a></li>
-						<li><a class="smoothscroll"  href="#portfolio" title="">Portfolio</a></li>
-            <li><a class="smoothscroll"  href="#contact" title="">Contact</a></li>
-
-   	</div> <!-- /row -->
-   </header> <!-- /header -->
-
-	<!-- intro section
-   ================================================== -->
-   <section id="intro">
-
-   	<div class="intro-overlay"></div>
-
-   	<div class="intro-content">
-   		<div class="row">
-
-   			<div class="col-twelve">
-
-	   			<h5>Hello, World.</h5>
-          <h1>I'm Jose Grimaldo Jr</h1>
-
-	   			<p class="intro-position">
-	   				<span>I HELP TURN DATA INTO DECISIONS</span>
-	   			</p>
-
-	   			<a class="button stroke smoothscroll" href="#about" title="">More About Me</a>
-
-	   		</div>
-
-   		</div>
-   	</div> <!-- /intro-content -->
-
-   	<ul class="intro-social">
-
-         <li><a href="https://linkedin.com/in/josegrimaldojr"><i class="fa fa-linkedin"></i></a></li>
-        <li><a href="https://facebook.com/joegrimaldo"><i class="fa fa-facebook"></i></a></li>
-        <li><a href="https://www.instagram.com/joegrimaldo/"><i class="fa fa-instagram"></i></a></li>
-        <li><a href="https://josegrimaldojr.github.io"><i class="fa fa-github"></i></a></li>
-      </ul> <!-- /intro-social -->
-
-   </section> <!-- /intro -->
-
-
-   <!-- about section
-   ================================================== -->
-   <section id="about">
-
-   	<div class="row section-intro">
-   		<div class="col-twelve">
-
-   			<h1>Let me introduce myself.</h1>
-
-   			<div class="intro-info">
-
-   				<img src="images/profile-pic.jpg" alt="Profile Picture">
-
-   				<p class="lead">My name is Jose a.k.a. "Joe", I specialize in turning data into decisions. I leverage data analytics and technology to provide valuable insights and inform strategic decision-making in the organization. I work closely with cross-functional teams such as data scientists, data architects, analysts, and business stakeholders, executives, to extract, transform, load, and analyze large datasets.
-          </p>
-   			</div>
-
-   		</div>
-   	</div> <!-- /section-intro -->
-
-   	<div class="row about-content">
-
-   		<div class="col-six tab-full">
-
-   			<h3>Profile</h3>
-   			<p align="justify">I have more than 15 years combined experience in data visualization, data modeling techniques and technologies, data validation and integration, and data analytics. I help turn data into decisions.</p>
-
-   			<ul class="info-list">
-   				<li>
-   					<strong>Fullname:</strong>
-   					<span>Jose Grimaldo Jr</span>
-   				</li>
-   				<li>
-   					<strong>Birth Year:</strong>
-   					<span>1984</span>
-   				</li>
-   				<li>
-   					<strong>Website:</strong>
-   					<span>https://josegrimaldojr.github.io</span>
-   				</li>
-   				<li>
-   					<strong>Email:</strong>
-   					<span>josegrimaldojr@gmail.com</span>
-   				</li>
-          <li>
-            <strong>Mobile:</strong>
-            <span>+63-9-17-935-4141</span>
-          </li>
-
-   			</ul> <!-- /info-list -->
-
-   		</div>
-
-   		<div class="col-six tab-full">
-
-   			<h3>Skills & Tools</h3>
-   			<p align="justify"> 
-          <b>Business Intelligence (15+ years):</b> Tableau, PowerBI, Google Data Studio, Python/R, Excel + VBA, etc.<br/> 
-          <b>SQL (15 +years):</b> Dbeaver, Google BigQuery, MySQL, MSSQL, Oracle Developer, PostgreSQL, etc. <br/> 
-          <b>Automation (15+ years):</b> PowerShell, Batch Scripting, Task Scheduler, etc.<br/>
-          <b>Web Development (15+ years): </b> Visual Studio Code, Sublime, GitHub, Postman, etc.<br/>
-          <b>Project Management (10+ years): </b> FlowLu, Remedy/ Smart IT, MS Teams, Sharepoint, Miro, etc.<br/>
-          <b>Big Data Management (7+ years):</b> Hadoop, Apache Hive, Apache Spark, etc.<br/>
-          <b>ETL (7+ years):</b> Informatica BDM, Tableau Prep builder, Talend, Amazon Glue, Snowflake, etc.<br/>
-        </p>
-
-   		</div>
-
-   	</div>
-
-   	<div class="row button-section">
-   		<div class="col-twelve">
-   			<a href="#contact" title="Hire Me" class="button stroke smoothscroll">Contact</a>
-   			<a href="https://drive.google.com/file/d/1fQMH9lW4g45AgYPL0EhqjpTdGVM_HpOM/view?usp=sharing" title="Download FCV" class="button button-primary">Download Full CV</a>
-   		</div>
-   	</div>
-
-   </section> <!-- /process-->
-
-
-   <!-- resume Section
-   ================================================== -->
-	<section id="resume" class="grey-section">
-
-		<div class="row section-intro">
-   		<div class="col-twelve">
-
-   			<h1>More of my credentials.</h1>
-
-
-   		</div>
-   	</div> <!-- /section-intro-->
-
-   	<div class="row resume-timeline">
-
-   		<div class="col-twelve resume-header">
-
-   		</div> <!-- /resume-header -->
-
-   		<div class="col-twelve">
-
-   			<div class="timeline-wrap">
-
-<!-- /timeline-block
-            <div class="timeline-block">
-
-            <div class="timeline-ico">
-              <i class="fa fa-briefcase"></i>
-            </div>
-
-            <div class="timeline-header">
-              <h3>Principal ETL Developer / Consultant</h3>
-              <p>May 2024 - Present</p>
-            </div>
-
+  <!-- About -->
+  <section id="about">
+    <div class="row section-intro"><div class="col-twelve">
+      <h1>Let me introduce myself.</h1>
+      <div class="intro-info">
+        <img src="images/profile-pic.jpg" alt="Portrait of Jose Grimaldo Jr">
+        <p class="lead">I am Jose "Joe" Grimaldo Jr., a senior data engineering and analytics professional with 16+ years of experience translating complex data into reliable business decisions. I design and deliver SQL-driven ETL/ELT workflows, data integration and modeling solutions, automated reporting, and data quality controls. I collaborate with data engineers, architects, analysts, and business stakeholders to turn requirements into scalable analytics solutions.</p>
+      </div>
+    </div></div>
+    <!-- Skills: full-width responsive card grid -->
+    <div class="row skills-section">
+      <div class="col-twelve">
+        <div class="skills-heading">
+          <h3>Skills &amp; Tools</h3>
+          <p>Technologies and capabilities across enterprise data engineering, analytics and delivery.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-database" aria-hidden="true"></i><h4>SQL &amp; Databases</h4></div>
+            <span class="skill-experience">16+ years</span>
+            <p>Snowflake, DBeaver, Hive, Impala, Google BigQuery, PostgreSQL, MySQL, Microsoft SQL Server, Oracle </p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-exchange" aria-hidden="true"></i><h4>ETL/ELT &amp; Data Pipelines</h4></div>
+            <span class="skill-experience">8+ years</span>
+            <p>DBT, Stored Procedures, Python, Tableau Prep Builder, Informatica BDM, Talend, AWS Glue </p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-bar-chart" aria-hidden="true"></i><h4>Visualization &amp; Reporting</h4></div>
+            <span class="skill-experience">15+ years</span>
+            <p>Tableau, Power BI, AWS Quick Sight, Google Data Studio, Excel</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-server" aria-hidden="true"></i><h4>Big Data</h4></div>
+            <span class="skill-experience">8+ years</span>
+            <p>Snowflake, Hive, Impala, Informatica</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-code" aria-hidden="true"></i><h4>Programming &amp; Automation</h4></div>
             
-	  <div class="timeline-content">
-              	     <h4>Client under UB<sup>x</sup>: UnionBank Philippines (unionbankph.com)</h4>
-              <h4> *** Multifaceted role  driving the success of marketing initiatives through data-driven insights and automation ***</h4>
-
-              <p align="justify">
-              <b>Campaign Development & Execution:</b> Collaborate with marketing strategists to design, develop, and execute targeted campaigns aimed at customer acquisition, retention, and engagement. Create, optimize, and maintain SQL scripts (e.g., Hive SQL) for data extraction, transformation, and analysis to support various marketing campaigns.<br/>
-
-              <b>Data Integration & Analysis:</b> Integrate data from multiple banking systems and platforms to provide a unified view of customer interactions, product usage, and campaign performance. Develop and refine complex queries for data retrieval, ensuring accurate targeting and segmentation for personalized campaigns. Analyze large datasets to uncover insights into customer behavior, preferences, and trends that inform marketing strategies.<br/>
-
-              <b>Optimization & Automation:</b> Optimize data processes and scripts for performance and scalability, ensuring the efficient handling of large data volumes. Automate repetitive data processing tasks to streamline the preparation of campaign lists and reports, improving the speed of execution. Implement and maintain tagging logic, such as segmenting top spenders and other key customer groups.<br/>
-
-              <b>Technical Leadership:</b> Collaborate with other developers on best practices in coding, query optimization, and data management. Provide technical guidance on system architecture, ensuring that the team’s solutions are both scalable and secure. Participate on code reviews and maintain high standards for code quality and performance.<br/>
-
-              <b>Quality Assurance & Compliance:</b> Ensure data accuracy, integrity, and privacy, adhering to industry regulations and internal data governance policies. Conduct thorough testing of scripts and processes to ensure reliability and compliance with banking standards. Regularly monitor campaign processes for potential issues and provide solutions to mitigate risks.<br/>
-
-              </p>
-		    
-            </div>
-
-          </div>  -->
-
-
-          <div class="timeline-block">
-
-            <div class="timeline-ico">
-              <i class="fa fa-briefcase"></i>
-            </div>
-
-            <div class="timeline-header">
-              <h3>ETL, Reports & Dashboard Delivery Lead</h3>
-              <p>November 2021 - Present</p>
-            </div>
-
-            <div class="timeline-content">
-              <h4>Client under 77GSI: UnionBank Philippines (unionbankph.com)</h4>
-              <h4> *** Delivered 100+ automated reports & dashboards, & 300+ ad hoc across the business groups of the bank. ***</h4>
-
-              <p align="justify">
-              <b>Solution Design and Planning:</b> Collaborate with stakeholders to understand business requirements and translate them into ETL and dashboard design specifications. Plan and develop the overall solution architecture, ensuring alignment with project objectives.<br/>
-              
-              <b>ETL Development and Implementation:</b> Oversee the development and implementation of ETL processes to extract, transform, and load data from various sources into target systems or data warehouses. Ensure adherence to best practices, data quality standards, and performance optimization techniques.<br/>
-              
-              <b>Dashboard Development and Visualization:</b> Lead the development of interactive dashboards using visualization tools such as Tableau, Power BI, or similar platforms. Guide the team in creating visually appealing and intuitive dashboards that effectively convey data insights and support data-driven decision-making. <br/>
-
-              <b>Resource Management:</b> Allocate resources effectively, considering skills, capacity, and project requirements. Coordinate and manage the activities of data engineers, dashboard developers, and other team members to ensure timely and high-quality deliverables.<br/>
-              
-              <b>Stakeholder Management:</b> Engage and communicate with stakeholders to gather requirements, manage expectations, and provide regular project updates. Collaborate with business users to refine dashboard requirements and ensure alignment with their needs.<br/>
-              
-              <b>Quality Assurance and Testing:</b> Establish and enforce data quality standards, testing procedures, and quality control mechanisms. Conduct thorough testing of ETL processes and dashboards to ensure accuracy, reliability, and performance.<br/>
-              
-              <b>Risk and Issue Management:</b> Identify project risks and issues, assess their impact on project delivery, and develop mitigation strategies. Proactively monitor and address potential roadblocks or challenges that may impact the successful completion of the project.<br/>
-              
-              <b>Documentation and Knowledge Management:</b> Ensure the documentation of ETL processes, dashboard specifications, technical configurations, and best practices. Foster knowledge sharing and create a repository of reusable assets and templates.<br/>
-              
-              <b>Continuous Improvement:</b> Drive continuous improvement initiatives to enhance delivery processes, optimize performance, and incorporate industry best practices.<br/>
-              
-              <b>Team Leadership and Development:</b> Provide leadership and guidance to the delivery team, fostering a collaborative and high-performing work environment. Coach and mentor team members, promote skill development, and facilitate knowledge transfer.<br/>
-
-              </p>
-            </div>
-
-          </div> <!-- /timeline-block -->
-
-          <div class="timeline-block">
-
-            <div class="timeline-ico">
-              <i class="fa fa-briefcase"></i>
-            </div>
-
-            <div class="timeline-header">
-              <h3>Senior ETL and Dashboard Developer</h3>
-              <p>April 2021 – November 2021</p>
-            </div>
-
-            <div class="timeline-content">
-              <h4>Client under 77GSI: UnionBank Philippines (unionbankph.com)</h4>
-              <h4> *** Developed ETLs and 50+ reports & dashboards, & 150+ ad hoc across the business groups of the bank. ***</h4>
-
-              <p align="justify">
-              <b>ETL Development:</b> Design and develop ETL processes to extract data from various sources, transform and cleanse it to meet business requirements, and load it into target systems or data warehouses.
-              <br/>
-              
-              <b>Data Integration:</b> Collaborate with data engineers and database administrators to integrate data from different systems, ensuring data consistency, accuracy, and integrity.<br/>
-              
-              <b>Dashboard Development:</b> Create interactive dashboards using visualization tools such as Tableau, Power BI, or similar platforms. Develop visually appealing and user-friendly interfaces that enable stakeholders to explore and analyze data effectively.<br/>
-              
-              <b>Data Modeling:</b> Design and implement data models that support efficient data retrieval and analysis within dashboards and reporting solutions.<br/>
-              
-              <b>Data Quality and Governance:</b> Ensure data quality by implementing data validation checks, error handling mechanisms, and data cleansing processes. Adhere to data governance policies and standards to maintain data consistency and security.<br/>
-              
-              <b>Performance Optimization:</b> Optimize ETL processes and dashboard performance by fine-tuning queries, indexing strategies, and implementing caching mechanisms.<br/>
-    
-              <b>Collaboration and Stakeholder Management:</b> Collaborate with cross-functional teams to understand business requirements and translate them into technical solutions. Work closely with business stakeholders to gather feedback, refine requirements, and deliver solutions that meet their needs. <br/>
-
-              <b>Documentation and Maintenance:</b> Document ETL processes, dashboard specifications, and technical solutions. Provide support and maintenance for existing ETL workflows and dashboards.<br/>
-
-              </p>
-            </div>
-
-          </div> <!-- /timeline-block -->
-
-          <div class="timeline-block">
-
-            <div class="timeline-ico">
-              <i class="fa fa-briefcase"></i>
-            </div>
-
-            <div class="timeline-header">
-              <h3>Senior Data Insighter</h3>
-              <p>August 2020 – March 2021</p>
-            </div>
-
-            <div class="timeline-content">
-              <h4>Client under 77GSI: UnionBank Philippines (unionbankph.com)</h4>
-              <h4>*** Supported 100+ digital & non-digital branches in identifying opportunities/leads to drive revenue growth ***</h4>
-
-              <p align="justify">
-              <b>Data Analysis:</b> Analyze complex datasets using statistical techniques and data mining methods to identify trends, patterns, and relationships within the data. <br/>
-              
-              <b>Data Visualization:</b> Create compelling visualizations, dashboards, and reports to present data insights in a clear and concise manner to stakeholders, enabling effective decision-making.<br/>
-              
-              <b>Insights and Recommendations:</b> Translate data analysis results into actionable insights and recommendations that address business challenges and opportunities.<br/>
-              
-              <b>Data Modeling:</b> Develop and implement data models and algorithms to support data analysis, predictive modeling, and forecasting.<br/>
-              
-              <b>Collaborative Approach:</b> Collaborate with cross-functional teams, including data scientists, analysts, and business stakeholders, to understand business requirements and align data insights with organizational goals. Data Quality and Integrity: Ensure the accuracy, reliability, and integrity of data by performing data cleaning, validation, and quality checks. <br/>
-              
-              <b>Continuous Improvement:</b> Stay updated with the latest trends and advancements in data analysis techniques, tools, and technologies, and proactively identify opportunities to improve data analysis processes and methodologies.<br/>
-              
-              <b>Data Governance:</b> Adhere to data governance policies and procedures, ensuring compliance with data privacy regulations and security protocols.<br/>
-
-              </p>
-            </div>
-
-          </div> <!-- /timeline-block -->
-
-   				<div class="timeline-block">
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-briefcase"></i>
-	   				</div>
-
-	   				<div class="timeline-header">
-	   					<h3>Project Team Leader</h3>
-	   					<p>March 2013 – March 2019</p>
-	   				</div>
-
-	   				<div class="timeline-content">
-	   					<h4>WSP Manila, Inc. (wsp.com)</h4>
-              <h4>*** Provide leadership, guidance, and direction to the project team, ensuring successful project execution. Responsible for effective team management, communication, and coordination to achieve project goals and deliver high-quality results. ***</h4>
-
-	   					<p align="justify">
-                <b>Project Planning and Execution:</b> Collaborate with project stakeholders to define project goals, objectives, scope, and deliverables. Develop project plans, timelines, and resource allocation strategies to ensure successful project execution. <br/>
-
-                <b>Team Leadership:</b> Lead a team of data analysts, providing guidance, mentorship, and support throughout the project lifecycle. Assign tasks, monitor progress, and ensure the team's adherence to project timelines and quality standards.<br/>
-
-                <b>Data Analysis and Insight Generation: </b> Oversee data analysis activities, including data collection, cleansing, transformation, and analysis using appropriate tools and techniques. Collaborate with the team to generate actionable insights, recommendations, and visualizations to support project goals and objectives.<br/>
-
-                <b>Stakeholder Management:</b> Establish and maintain strong relationships with project stakeholders, including clients, project managers, and business leaders. Ensure effective communication, manage expectations, and provide regular updates on project progress and deliverables.<br/>
-
-                <b>Quality Assurance:</b> Ensure the accuracy, integrity, and quality of data analysis outputs. Implement quality assurance processes and review the work of the team members to identify and address any discrepancies or gaps.<br/>
-
-                <b>Technical Expertise and Guidance:</b> Provide technical expertise and guidance to the team members in data analysis methodologies, statistical techniques, and data visualization tools. Support their professional development and enhance their analytical skills.<br/>
-
-                <b>Collaboration and Cross-functional Coordination: </b> Collaborate with cross-functional teams, including data engineering, business intelligence, and stakeholders from different departments, to understand project requirements, align on objectives, and drive data-driven decision-making. <br/>
-
-                <b>Project Reporting and Documentation:</b> Prepare project status reports, documentation, and presentations to communicate project progress, insights, and outcomes to stakeholders. Ensure documentation of methodologies, processes, and best practices for future reference.<br/>
-
-                <b>Continuous Improvement:</b> Identify opportunities for process improvement, efficiency gains, and innovation in data analysis practices and project management. Foster a culture of continuous learning and growth within the team.<br/>
-
-                <b>Industry Trends and Best Practices:</b> Stay updated with industry trends, emerging technologies, and best practices in data analysis, data management, and project management. Share knowledge and insights with the team to drive innovation and improve project outcomes.
-              </p>
-	   				</div>
-
-	   			</div> <!-- /timeline-block -->
-
-	   			<div class="timeline-block">
-
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-briefcase"></i>
-	   				</div>
-
-	   				<div class="timeline-header">
-              <h3>Senior Data Analyst</h3>
-	   					<p>October 2012 - March 2013</p>
-	   				</div>
-
-	   				<div class="timeline-content">
-              <h4>WSP Manila, Inc. (wsp.com)</h4>
-              <h4> *** Analyze and interpret data, provide insights to support strategic decision-making, and drive business success through data-driven approaches. ***</h4>
-
-              <p align="justify">
-               <b>Roles:</b> Data Analysis and Interpretation, Business Intelligence and Reporting, Data Mining and Modeling, Data Quality and Governance, Cross-functional Collaboration, Advanced Analytics, Performance Monitoring and KPIs, Data-driven Decision Making, Mentoring and Leadership, and Industry Knowledge and Continuous Learning
-
-              </p>
-	   				</div>
-
-	   			</div> <!-- /timeline-block -->
-
-	   			<div class="timeline-block">
-
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-briefcase"></i>
-	   				</div>
-
-	   				<div class="timeline-header">
-	   					<h3>Senior Materials Data Analyst</h3>
-	   					<p>June 2010 - March 2012</p>
-	   				</div>
-
-	   				<div class="timeline-content">
-	   					<h4>Emerson Global Materials Data Center (emerson.com)</h4>
-              <h4>***Leverage data to optimize materials management processes, support decision-making, and drive operational efficiency within an organization. ***</h4>
-	   					<p align="justify"> <b>Roles:</b> Data Analysis and Interpretation, Inventory Optimization, Supplier Performance Analysis, Demand Forecasting and Planning, Reporting and Visualization, Process Improvement, Team Leadership and Mentoring, Data Governance and Quality Assurance, and Stakeholder Management
-              </p>
-	   				</div>
-            <div class="timeline-block">
-
-              <div class="timeline-ico">
-                <i class="fa fa-briefcase"></i>
-              </div>
-
-                <div class="timeline-header">
-                  <h3>Materials Data Analyst</h3>
-                  <p>2008 - 2010</p>
-                </div>
-
-                <div class="timeline-content">
-                  <h4>Emerson Global Materials Data Center (emerson.com)</h4>
-                  <h4>*** Leverage data to optimize materials management processes, improve supplier performance, and drive cost savings within an organization. ***</h4>
-                  <p align="justify">
-                    <b>Roles:</b> Data Analysis and Interpretation, Inventory Optimization, Demand Forecasting, Supplier Performance Analysis, Reporting and Visualization, Process Improvement, Data Integrity and Quality, Cross-functional Collaboration, Continuous Learning and Development, and Compliance and Documentation
-                  </p>
-                </div>
-
-
-	   			</div> <!-- /timeline-block -->
-
-   			</div> <!-- /timeline-wrap -->
-
-   		</div> <!-- /col-twelve -->
-
-   	</div> <!-- /resume-timeline -->
-
-   	<div class="row resume-timeline">
-
-   		<div class="col-twelve resume-header">
-
-   		</div> <!-- /resume-header -->
-
-   		<div class="col-twelve">
-
-   			<div class="timeline-wrap">
-
-   				<div class="timeline-block">
-
-	   			</div> <!-- /timeline-block -->
-
-
-	   			</div> <!-- /timeline-block -->
-
-   			</div> <!-- /timeline-wrap -->
-
-   		</div> <!-- /col-twelve -->
-
-   	</div> <!-- /resume-timeline -->
-
-	</section> <!-- /features -->
-
-
-	<!-- Portfolio Section
-   ================================================== -->
-	<section id="portfolio">
-
-		<div class="row section-intro">
-   		<div class="col-twelve">
-
-   			<h1>Check Out Some of My Works.</h1>
-
-   			<p class="lead">If your organization seeks to improve analytics and get the most out of data, it is a must to have your sights set on data visualization. According to psychological research, 90% of all the information that we perceive comes from our sense of sight. Hover to the images below and click to view the details and the link to the dashboards.</p>
-
-   		</div>
-   	</div> <!-- /section-intro-->
-
-   	<div class="row portfolio-content">
-
-   		<div class="col-twelve">
-
-   			<!-- portfolio-wrapper -->
-	         <div id="folio-wrapper" class="block-1-2 block-mob-full stack">
-
-	         	<div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/KPI.png" alt="KPI">
-	                  <a href="#modal-01" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-		     					       <h3 class="folio-title">Executive Summary</h3>
-		     					    	 <span class="folio-types">
-		     					       	  Organizations use KPI to evaluate their success
-                            <br>at reaching targets.
-		     					       </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-	        		<div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/QandA.png" alt="QandA">
-	               	<a href="#modal-02" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Q&A Dashboard</h3>
-		     					    	<span class="folio-types">
-		     					       	  This is a collection of charts that provide answer to
-                            <br>specific questions across a variety of sometimes
-                            <br> disparate topics.
-		     					      </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-	            <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/TopDown.png"alt="TopDown">
-	                  <a href="#modal-03" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Top Down Dashboard</h3>
-		     					    	<span class="folio-types" align="justify">
-		     					       	  This is focused on a single topic and shows high level,
-                            <br> aggregated KPI as well as specific details that
-                            <br>could provide more context or insight.
-		     					      </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-	            <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/BottomUp.png" alt="BottomUp">
-	                  <a href="#modal-04" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Bottom Up Dashboard</h3>
-		     					    	<span class="folio-types">
-		     					       	  This provides granular details on a topic then allows users
-                            <br>to view those details in context or in aggregate
-                            <br>across the broader organization.
-		     					      </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-	        		<div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/BigChart.png" alt="BigChart">
-	                  <a href="#modal-05" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">One Big Chart</h3>
-		     					    	<span class="folio-types">
-		     					       	 This shows a single visualization with the ability
-                           <br>to filter or drill down.
-		     					      </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-              <div class="bgrid folio-item">
-	               <div class="item-wrap">
-	               	<img src="images/portfolio/Level.png" alt="Level">
-	                  <a href="#modal-06" class="overlay">
-	                     <div class="folio-item-table">
-	                     	<div class="folio-item-cell">
-	                     		<h3 class="folio-title">Levels of Reports</h3>
-		     					    	<span class="folio-types">
-		     					       	 The type of dashboard requirements depends on several factors.
-                           <Br> It depends on the level of detail, granularity, and
-                             <br> roles in the organization.
-		     					      </span>
-		     					   </div>
-	                     </div>
-	                  </a>
-	               </div>
-	        		</div> <!-- /folio-item -->
-
-	            <!-- modal popups - begin
-	            ============================================================= -->
-	            <div id="modal-01" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-
-				     		<img src="images/portfolio/modals/m-KPI.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>KPI Dashboard</h4>
-					      <p>The KPI dashboard is a compilation of disparate metrics typically used by executives to easily monitor the most important metrics in the organization. This dashboard typically provides less detail or context than other dashboards. It is generally viewed on a regular basis, at a glance. It is good for providing quick what, where and when information that others will then go action on or investigate. This dashboard type is not good for more complex why and how questions because it is not good for exploratory analytics.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-01 -->
-
-				   <div id="modal-02" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-QandA.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>Q & A Dashboard</h4>
-					      <p>The Q&A dashboard is a collection of charts that provide answers to specific questions across a variety of sometimes disparate topics. These are usually the most urgent questions within an organization or segment of the organization. These questions could align to a broad strategic plan, an urgent initiative or a specific problem area in the business. This type of dashboard can be used by executives or middle management to actively track multiple issues on a regular basis. It is not good for monitoring broad organizational KPIs or drilling into complex issues for insights.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-02 -->
-
-				   <div id="modal-03" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-TopDown.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>Top Down Dashboard</h4>
-					      <p>The Top Down dashboard is focused on a single topic and shows high level, aggregate KPIs as well as specific details that could provide more context or insight. This dashboard type is good for focusing on a specific segment of an organization. Users can monitor a key metric at glance and/or drill into why a pattern might be occurring. It is good for organization leads like VPs or Directors and middle management who are responsible for overseeing or managing a discrete component of an organization. It is not good for presenting a comprehensive view of complex organizations because the dashboard can easily become overwhelming.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-03 -->
-
-				   <div id="modal-04" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-BottomUp.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>Bottom Up Dashboard</h4>
-					      <p>The Bottom Up dashboard provides granular details on a topic then allows users to view those details in context or in aggregate across the broader organization. This type of dashboard is good for middle management or analysts looking to monitor patterns at a very detailed level. The performance of specific data points is more important than the aggregate performance of all of the data points. This type of dashboard is good for identifying specific issues that require action or intervention. It is not good for seeing a comprehensive view of the organization or monitoring key questions at a high level.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-04 -->
-
-				   <div id="modal-05" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-BigChart.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>One Big Chart</h4>
-					      <p>One Big Chart dashboard shows a single visualization with the ability to filter or drill down. This is usually a map or scatter plot; a data dense visualization that requires a lot of screen real estate to render all of the details clearly. This type of dashboard is good for analysts to monitor or visually analyze specific issues and patterns across a large number of data points. The analyst would presumably have a strong understanding of the data and context of what is being presented. This type of dashboard is not good for seeing aggregate patterns across an organization or easily answering specific questions. It is also sometimes difficult to interpret the details in a broader context.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-05 -->
-
-				   <div id="modal-06" class="popup-modal slider mfp-hide">
-
-				     	<div class="media">
-				     		<img src="images/portfolio/modals/m-Level.png" alt="" />
-				     	</div>
-
-					   <div class="description-box">
-					      <h4>Levels of Reports</h4>
-					      <p> Reporting levels in the internal management fall into three categories. They are top level, middle level, and junior level managements. They need different level of reports depending upon their function in the organization. A good dashboard covers all aspects or reporting that includes an executive summary, question and answer, top down level of details, bottom up level of details and grand or big chart with greater granularity.
-                </p>
-
-					      <div class="categories">Analytics and Visualization | Business Intelligence</div>
-					   </div>
-
-			         <div class="link-box">
-			            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
-					      <a href="#" class="popup-modal-dismiss">Close</a>
-			         </div>
-
-				   </div> <!-- /modal-06 -->
-
-
-				   <!-- modal popups - end
-	            ============================================================= -->
-
-	         </div> <!-- /portfolio-wrapper -->
-
-   		</div>  <!-- /twelve -->
-
-   	</div> <!-- /portfolio-content -->
-
-	</section> <!-- /portfolio -->
-
-
-
-   <!-- contact
-   ================================================== -->
-	<section id="contact">
-
-		<div class="row section-intro">
-   		<div class="col-twelve">
-
-   			<h1>I'd Love To Hear From You.</h1>
-
-
-   	<div class="row contact-info">
-
-   		<div class="col-four tab-full">
-
-   			<div class="icon">
-   				<i class="icon-pin"></i>
-   			</div>
-
-   			<h5>Location</h5>
-
-   			<p>
-            Quezon City, Philippines
-            </p>
-
-   		</div>
-
-   		<div class="col-four tab-full collapse">
-
-   			<div class="icon">
-   				<i class="icon-mail"></i>
-   			</div>
-
-   			<h5>Email Me At</h5>
-
-   			<p>josegrimaldojr@gmail.com<br>
-
-			   </p>
-
-   		</div>
-
-   		<div class="col-four tab-full">
-
-   			<div class="icon">
-   				<i class="icon-phone"></i>
-   			</div>
-
-   			<h5>Call Me At</h5>
-
-   			<p>
-			   	Mobile: (+639) 17 9354141
-			   </p>
-
-   		</div>
-
-   	</div> <!-- /contact-info -->
-
-	</section> <!-- /contact -->
-
-
-   <!-- footer
-   ================================================== -->
-
-   <footer>
-     	<div class="row">
-
-     		<div class="col-six tab-full pull-right social">
-
-     			<ul class="footer-social">
-            <li><a href="https://linkedin.com/in/josegrimaldojr"><i class="fa fa-linkedin"></i></a></li>
-           <li><a href="https://facebook.com/joegrimaldo"><i class="fa fa-facebook"></i></a></li>
-             <li><a href="https://www.instagram.com/joegrimaldo/"><i class="fa fa-instagram"></i></a></li>
-             <li><a href="https://josegrimaldojr.github.io"><i class="fa fa-github"></i></a></li>
-			   </ul>
-
-	      </div>
-
-      	<div class="col-six tab-full">
-	      	<div class="copyright">
-		        	<span>© Copyright ○ Jose Grimaldo Jr. ○ Philippines</span>
-		         </div>
-	      	</div>
-
-	      	<div id="go-top">
-		         <a class="smoothscroll" title="Back to Top" href="#top"><i class="fa fa-long-arrow-up"></i></a>
-		      </div>
-
-      	</div> <!-- /row -->
-   </footer>
-
-   <div id="preloader">
-    	<div id="loader"></div>
-   </div>
-
-   <!-- Java Script
-   ================================================== -->
-   <script src="js/jquery-2.1.3.min.js"></script>
-   <script src="js/plugins.js"></script>
-   <script src="js/main.js"></script>
-
+            <p>Python, PowerShell, VBA, Batch File, Task Scheduler, Stored Procedures</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-sitemap" aria-hidden="true"></i><h4>Data Warehousing &amp; Modeling</h4></div>
+            
+            <p>Warehouse integration, analytical models, query tuning, performance optimization</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-check-circle" aria-hidden="true"></i><h4>Data Quality &amp; Governance</h4></div>
+            
+            <p>Validation, cleansing, integrity checks, testing, documentation, risk mitigation</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-heading"><i class="fa fa-users" aria-hidden="true"></i><h4>Development &amp; Collaboration</h4></div>
+            
+            <p>GitHub, VS Code, Postman, Microsoft Teams, SharePoint, Miro</p>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="row button-section"><div class="col-twelve">
+      <a class="button button-primary smoothscroll" href="#contact">Contact</a>
+      <a class="button button-primary" href="https://drive.google.com/file/d/1fQMH9lW4g45AgYPL0EhqjpTdGVM_HpOM/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Full CV</a>
+    </div></div>
+  </section>
+
+  <!-- Data engineering -->
+  <section id="engineering-focus" class="grey-section">
+    <div class="row section-intro"><div class="col-twelve">
+      <h2></h2>
+      <h1>Data Engineering Focus</h1>
+      <p class="lead">From raw enterprise data to trusted, actionable analytics.</p>
+    </div></div>
+    <div class="row about-content">
+      <div class="col-six tab-full">
+        <h3>Build &amp; Integrate</h3>
+        <p>SQL-driven data pipelines, ETL/ELT workflows, data warehouse integration, analytical data modeling and automated processing across banking and enterprise environments.</p>
+        <h3>Validate &amp; Optimize</h3>
+        <p>Data cleansing, integrity checks, quality assurance, query performance tuning, process monitoring, code review, and technical documentation.</p>
+      </div>
+      <div class="col-six tab-full">
+        <h3>Analyze &amp; Communicate</h3>
+        <p>Large-scale dataset analysis, statistical techniques, predictive-modeling support, and clear reporting through Tableau, Power BI, and AWS QuickSight.</p>
+        <h3>Deliver &amp; Collaborate</h3>
+        <p>Translate business questions into dependable data solutions; collaborate with engineering, analytics and business teams; identify delivery risks and drive continuous improvement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="grey-section">
+    <div class="row section-intro"><div class="col-twelve"><h1>More of my credentials.</h1></div></div>
+    <div class="row resume-timeline"><div class="col-twelve"><div class="timeline-wrap">
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Senior Data Engineering Lead</h3><p>October 2025 - Present</p></div>
+        <div class="timeline-content"><h4>UnionBank Philippines</h4><p><strong>Delivered 350+ marketing leads across banking business groups, associated with more than PHP20B (about USD300M) in reported annual revenue.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Data-Driven Campaign Delivery:</strong> Lead data-driven campaigns for customer acquisition, retention and engagement across banking business groups.</li>
+            <li><strong>SQL &amp; Data Integration:</strong> Coordinate extraction, transformation, segmentation and validation for campaign audiences and reporting.</li>
+            <li><strong>Stakeholder Collaboration:</strong> Translate requirements into repeatable workflows and actionable insights across teams.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>ETL, Reports &amp; Dashboard Delivery Lead</h3><p>November 2021 - October 2025</p></div>
+        <div class="timeline-content"><h4>Client under 77GSI: UnionBank Philippines</h4><p><strong>Delivered 100+ automated reports and dashboards and 300+ ad hoc reports across banking business groups.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Solution Design and Planning:</strong> Translate stakeholder requirements into ETL and dashboard specifications and solution architecture.</li>
+            <li><strong>ETL/ELT Pipeline Delivery:</strong> Oversee extraction, transformation, loading, maintenance, data quality and performance.</li>
+            <li><strong>Dashboard Development and Visualization:</strong> Lead Tableau, Power BI and other dashboard development.</li>
+            <li><strong>Resource Management:</strong> Coordinate team capacity, assignments and deliverables.</li>
+            <li><strong>Stakeholder Management:</strong> Gather requirements, manage expectations and communicate progress.</li>
+            <li><strong>Quality Assurance and Testing:</strong> Establish quality standards and test ETL processes and dashboards.</li>
+            <li><strong>Risk and Issue Management:</strong> Identify and mitigate delivery risks and blockers.</li>
+            <li><strong>Documentation and Knowledge Management:</strong> Document pipelines, dashboards, configurations and reusable templates.</li>
+            <li><strong>Continuous Improvement:</strong> Improve processes, performance and delivery practices.</li>
+            <li><strong>Team Leadership and Development:</strong> Mentor team members and support knowledge transfer.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Senior ETL and Dashboard Developer</h3><p>April 2021 - November 2021</p></div>
+        <div class="timeline-content"><h4>Client under 77GSI: UnionBank Philippines</h4><p><strong>Developed ETLs, 50+ reports and dashboards and 150+ ad hoc reports.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>ETL Pipeline Development:</strong> Design, build and maintain extraction, cleansing, transformation and loading processes.</li>
+            <li><strong>Data Integration:</strong> Integrate data from multiple systems with consistent, accurate results.</li>
+            <li><strong>Dashboard Development:</strong> Build interactive dashboards for exploration and reporting.</li>
+            <li><strong>Data Modeling:</strong> Design models for efficient retrieval and analysis.</li>
+            <li><strong>Data Quality and Governance:</strong> Implement validation, error handling and governance controls.</li>
+            <li><strong>Performance Optimization:</strong> Tune ETL queries, indexes, caching and dashboards.</li>
+            <li><strong>Collaboration and Stakeholder Management:</strong> Gather feedback and translate business requirements into solutions.</li>
+            <li><strong>Documentation and Maintenance:</strong> Document and support ETL workflows and dashboards.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Senior Data Insighter</h3><p>August 2020 - March 2021</p></div>
+        <div class="timeline-content"><h4>Client under 77GSI: UnionBank Philippines</h4><p><strong>Supported 100+ digital and non-digital branches in identifying revenue opportunities and leads.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Data Analysis:</strong> Use statistical and data mining techniques to identify patterns and trends.</li>
+            <li><strong>Data Visualization:</strong> Build clear reports and dashboards for decision-making.</li>
+            <li><strong>Insights and Recommendations:</strong> Turn analysis into actionable business recommendations.</li>
+            <li><strong>Data Modeling:</strong> Develop models and algorithms for analysis, prediction and forecasting.</li>
+            <li><strong>Collaboration and Data Quality:</strong> Work with cross-functional teams; clean and validate data.</li>
+            <li><strong>Continuous Improvement:</strong> Improve analysis techniques, tools and methods.</li>
+            <li><strong>Data Governance:</strong> Follow data privacy and security requirements.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Project Team Leader</h3><p>March 2013 - March 2019</p></div>
+        <div class="timeline-content"><h4>WSP Manila, Inc.</h4><p><strong>Led project teams, coordinating delivery, communication and quality.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Project Planning and Execution:</strong> Define scope, objectives, timelines and resource plans.</li>
+            <li><strong>Team Leadership:</strong> Guide analysts, assign tasks and monitor delivery.</li>
+            <li><strong>Data Analysis and Insight Generation:</strong> Oversee collection, cleansing, analysis and visualizations.</li>
+            <li><strong>Stakeholder Management:</strong> Maintain client relationships and communicate project progress.</li>
+            <li><strong>Quality Assurance:</strong> Review analytical outputs for accuracy and integrity.</li>
+            <li><strong>Technical Expertise and Guidance:</strong> Mentor the team in analysis and visualization.</li>
+            <li><strong>Cross-functional Coordination:</strong> Align engineering, BI and business stakeholders.</li>
+            <li><strong>Project Reporting and Documentation:</strong> Prepare reports, presentations and documentation.</li>
+            <li><strong>Continuous Improvement:</strong> Improve project management and analytical processes.</li>
+            <li><strong>Industry Trends and Best Practices:</strong> Share emerging practices and tools.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Senior Data Analyst</h3><p>October 2012 - March 2013</p></div>
+        <div class="timeline-content"><h4>WSP Manila, Inc.</h4><p><strong>Analyzed and interpreted data to support strategic decisions.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Roles:</strong> Data analysis and interpretation; business intelligence and reporting; data mining and modeling; data quality and governance; cross-functional collaboration; advanced analytics; KPI monitoring; mentoring and continuous learning.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Senior Materials Data Analyst</h3><p>June 2010 - March 2012</p></div>
+        <div class="timeline-content"><h4>Emerson Global Materials Data Center</h4><p><strong>Used data to improve materials management and operational efficiency.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Roles:</strong> Data analysis; inventory optimization; supplier performance; demand forecasting; reporting; process improvement; team mentoring; data governance; stakeholder management.</li>
+          </ul></details>
+        </div>
+      </article>
+      <article class="timeline-block">
+        <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
+        <div class="timeline-header"><h3>Materials Data Analyst</h3><p>2008 - 2010</p></div>
+        <div class="timeline-content"><h4>Emerson Global Materials Data Center</h4><p><strong>Used data to improve materials management, supplier performance and costs.</strong></p>
+          <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
+            <li><strong>Roles:</strong> Data analysis; inventory optimization; demand forecasting; supplier performance; reporting; process improvement; data quality; collaboration; compliance and documentation.</li>
+          </ul></details>
+        </div>
+      </article>
+    </div></div></div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="row section-intro"><div class="col-twelve"><h1>Check Out Some of My Works.</h1></div></div>
+    <div class="row portfolio-content"><div class="col-twelve">
+      <div id="folio-wrapper" class="block-1-2 block-mob-full stack">
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/KPI.png" alt="Executive Summary dashboard preview" loading="lazy">
+            <a href="#modal-01" class="overlay" aria-label="View Executive Summary details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">Executive Summary</h3>
+                <span class="folio-types">Organizations use KPIs to evaluate progress toward targets.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/QandA.png" alt="Q&amp;A Dashboard dashboard preview" loading="lazy">
+            <a href="#modal-02" class="overlay" aria-label="View Q&amp;A Dashboard details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">Q&amp;A Dashboard</h3>
+                <span class="folio-types">Charts answering specific questions across different topics.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/TopDown.png" alt="Top Down Dashboard dashboard preview" loading="lazy">
+            <a href="#modal-03" class="overlay" aria-label="View Top Down Dashboard details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">Top Down Dashboard</h3>
+                <span class="folio-types">High-level KPIs with details for deeper context.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/BottomUp.png" alt="Bottom Up Dashboard dashboard preview" loading="lazy">
+            <a href="#modal-04" class="overlay" aria-label="View Bottom Up Dashboard details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">Bottom Up Dashboard</h3>
+                <span class="folio-types">Granular details with organizational context.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/BigChart.png" alt="One Big Chart dashboard preview" loading="lazy">
+            <a href="#modal-05" class="overlay" aria-label="View One Big Chart details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">One Big Chart</h3>
+                <span class="folio-types">A single visualization with filtering and drill-down.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div class="bgrid folio-item">
+          <div class="item-wrap">
+            <img src="images/portfolio/Level.png" alt="Levels of Reports dashboard preview" loading="lazy">
+            <a href="#modal-06" class="overlay" aria-label="View Levels of Reports details">
+              <div class="folio-item-table"><div class="folio-item-cell">
+                <h3 class="folio-title">Levels of Reports</h3>
+                <span class="folio-types">Reporting needs vary by organizational level and granularity.</span>
+              </div></div>
+            </a>
+          </div>
+        </div>
+        <div id="modal-01" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-KPI.png" alt="KPI Dashboard example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>KPI Dashboard</h4>
+            <p>A compilation of key metrics that lets executives monitor organizational performance at a glance. Best for quick status checks, rather than detailed exploratory analysis.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+        <div id="modal-02" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-QandA.png" alt="Q&amp;A Dashboard example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>Q&amp;A Dashboard</h4>
+            <p>A collection of charts addressing specific strategic, urgent or operational questions. Useful for monitoring several issues regularly.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+        <div id="modal-03" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-TopDown.png" alt="Top Down Dashboard example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>Top Down Dashboard</h4>
+            <p>Focuses on a single topic, combining aggregate KPIs with supporting details. Useful for managers monitoring a business segment and investigating trends.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+        <div id="modal-04" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-BottomUp.png" alt="Bottom Up Dashboard example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>Bottom Up Dashboard</h4>
+            <p>Starts with individual data points and lets users explore them in context or aggregate. Useful for analysts identifying issues requiring action.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+        <div id="modal-05" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-BigChart.png" alt="One Big Chart example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>One Big Chart</h4>
+            <p>A data-dense chart, such as a map or scatter plot, for exploring detailed patterns across many observations.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+        <div id="modal-06" class="popup-modal slider mfp-hide">
+          <div class="media"><img src="images/portfolio/modals/m-Level.png" alt="Levels of Reports example" loading="lazy"></div>
+          <div class="description-box">
+            <h4>Levels of Reports</h4>
+            <p>Executive, middle-management and operational audiences need different levels of reporting, from summaries to detailed views.</p>
+            <div class="categories">Analytics and Visualization | Business Intelligence</div>
+          </div>
+          <div class="link-box">
+            <a href="https://josegrimaldojr.github.io/dashboards.html">View Dashboard</a>
+            <a href="#" class="popup-modal-dismiss">Close</a>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="row section-intro"><div class="col-twelve">
+      <h1>I'd Love To Hear From You.</h1>
+      <div class="row contact-info">
+        <div class="col-four tab-full">
+          <div class="icon"><i class="icon-pin" aria-hidden="true"></i></div>
+          <h5>Location</h5><p>Quezon City, Philippines</p>
+        </div>
+        <div class="col-four tab-full collapse">
+          <div class="icon"><i class="icon-mail" aria-hidden="true"></i></div>
+          <h5>Email Me At</h5><p><a href="mailto:josegrimaldojr@gmail.com">josegrimaldojr@gmail.com</a></p>
+        </div>
+        <div class="col-four tab-full">
+          <div class="icon"><i class="icon-phone" aria-hidden="true"></i></div>
+          <h5>Call Me At</h5><p><a href="tel:+639179354141">+63 917 935 4141</a></p>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- Footer -->
+  <footer><div class="row">
+    <div class="col-six tab-full pull-right social"><ul class="footer-social">
+      <li><a href="https://linkedin.com/in/josegrimaldojr" aria-label="Linkedin"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+      <li><a href="https://facebook.com/joegrimaldo" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+      <li><a href="https://www.instagram.com/joegrimaldo/" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+      <li><a href="https://josegrimaldojr.github.io" aria-label="Github"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+    </ul></div>
+    <div class="col-six tab-full"><div class="copyright"><span>© Jose Grimaldo Jr. · Philippines</span></div></div>
+    <div id="go-top"><a class="smoothscroll" title="Back to Top" href="#top"><i class="fa fa-long-arrow-up" aria-hidden="true"></i></a></div>
+  </div></footer>
+
+  <div id="preloader" aria-hidden="true"><div id="loader"></div></div>
+  <script src="js/jquery-2.1.3.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
