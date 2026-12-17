@@ -48,7 +48,27 @@
     .expandable-section[open] summary::after { content: "−"; }
     .expandable-section ul { margin: 15px 0 0; padding-left: 22px; color: #444; line-height: 1.8; }
     .expandable-section li { margin-bottom: 8px; }
-    .intro-info img, .folio-item img { max-width: 100%; height: auto; object-fit: contain; }
+
+.intro-info img {
+    width: 280px;
+    height: 350px;
+    max-width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0.9rem 45px 0 0;
+    float: left;
+    shape-outside: inset(0 round 20px);
+    shape-margin: 20px;
+}
+
+.intro-info .lead {
+    text-align: justify;
+    padding-left: 0;
+    line-height: 1.9;
+    font-size: 2rem;
+}
+    /*.intro-info img, .folio-item img { max-width: 100%; height: auto; object-fit: contain; }*/
     .profile-copy, .skills-list { text-align: left; }
     .skills-list { padding-left: 20px; }
     .social-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -58,7 +78,13 @@
     .skills-section { padding-top: 15px; padding-bottom: 45px; }
     .skills-heading { text-align: center; margin-bottom: 30px; }
     .skills-heading h3 { margin-bottom: 8px; }
-    .skills-heading p { max-width: 650px; margin: 0 auto; }
+  .skills-heading p {
+    max-width: none;
+    width: 100%;
+    margin: 0 auto;
+    white-space: nowrap;
+    text-align: center;
+}
     .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .skill-card { padding: 24px; border: 1px solid #e4e9f0; border-radius: 12px; background: #f8fafc; box-shadow: 0 3px 12px rgba(6,24,43,.05); }
     .skill-card-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
@@ -80,7 +106,7 @@
           <ul class="main-navigation">
             <li class="current"><a class="smoothscroll" href="#intro">Home</a></li>
             <li><a class="smoothscroll" href="#about">About</a></li>
-            <li><a class="smoothscroll" href="#engineering-focus">Data Engineering</a></li>
+            <li><a class="smoothscroll" href="#engineering-focus">Expertise</a></li>
             <li><a class="smoothscroll" href="#resume">Resume</a></li>
             <li><a class="smoothscroll" href="#portfolio">Portfolio</a></li>
             <li><a class="smoothscroll" href="#contact">Contact</a></li>
@@ -113,15 +139,21 @@
       <h1>Let me introduce myself.</h1>
       <div class="intro-info">
         <img src="images/profile-pic.jpg" alt="Portrait of Jose Grimaldo Jr">
-        <p class="lead">I am Jose "Joe" Grimaldo Jr., a senior data engineering and analytics professional with 16+ years of experience translating complex data into reliable business decisions. I design and deliver SQL-driven ETL/ELT workflows, data integration and modeling solutions, automated reporting, and data quality controls. I collaborate with data engineers, architects, analysts, and business stakeholders to turn requirements into scalable analytics solutions.</p>
+        <p class="lead">I am Jose "Joe" Grimaldo Jr., a senior data engineering and analytics professional with 16+ years of experience translating complex data into reliable business decisions. I design and deliver SQL-driven ETL/ELT workflows, data integration and modeling solutions, automated reporting, and data quality controls. I collaborate with data engineers, solution  architects, data scientists, and data analysts, and business stakeholders to turn requirements into scalable analytics solutions.</p>
       </div>
     </div></div>
-    <!-- Skills: full-width responsive card grid -->
+
+    <div class="row button-section"><div class="col-twelve">
+      <a class="button button-primary smoothscroll" href="#contact">Contact</a>
+      <a class="button button-primary" href="https://drive.google.com/file/d/1fQMH9lW4g45AgYPL0EhqjpTdGVM_HpOM/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Full CV</a>
+    </div></div>
+
+        <!-- Skills: full-width responsive card grid -->
     <div class="row skills-section">
       <div class="col-twelve">
         <div class="skills-heading">
           <h3>Skills &amp; Tools</h3>
-          <p>Technologies and capabilities across enterprise data engineering, analytics and delivery.</p>
+          <p>Technologies &amp; capabilities across enterprise data engineering, analytics &amp; delivery.</p>
         </div>
         <div class="skills-grid">
           <article class="skill-card">
@@ -136,7 +168,7 @@
           </article>
           <article class="skill-card">
             <div class="skill-card-heading"><i class="fa fa-bar-chart" aria-hidden="true"></i><h4>Visualization &amp; Reporting</h4></div>
-            <span class="skill-experience">15+ years</span>
+            <span class="skill-experience">16+ years</span>
             <p>Tableau, Power BI, AWS Quick Sight, Google Data Studio, Excel</p>
           </article>
           <article class="skill-card">
@@ -167,16 +199,12 @@
         </div>
       </div>
     </div>
-    <div class="row button-section"><div class="col-twelve">
-      <a class="button button-primary smoothscroll" href="#contact">Contact</a>
-      <a class="button button-primary" href="https://drive.google.com/file/d/1fQMH9lW4g45AgYPL0EhqjpTdGVM_HpOM/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Full CV</a>
-    </div></div>
   </section>
 
   <!-- Data engineering -->
   <section id="engineering-focus" class="grey-section">
     <div class="row section-intro"><div class="col-twelve">
-      <h2></h2>
+      <h2>.</h2>
       <h1>Data Engineering Focus</h1>
       <p class="lead">From raw enterprise data to trusted, actionable analytics.</p>
     </div></div>
@@ -202,7 +230,7 @@
     <div class="row resume-timeline"><div class="col-twelve"><div class="timeline-wrap">
       <article class="timeline-block">
         <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
-        <div class="timeline-header"><h3>Senior Data Engineering Lead</h3><p>October 2025 - Present</p></div>
+        <div class="timeline-header"><h3>Senior Data Engineering Leader</h3><p>October 2025 - Present</p></div>
         <div class="timeline-content"><h4>UnionBank Philippines</h4><p><strong>Delivered 350+ marketing leads across banking business groups, associated with more than PHP20B (about USD300M) in reported annual revenue.</strong></p>
           <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
             <li><strong>Data-Driven Campaign Delivery:</strong> Lead data-driven campaigns for customer acquisition, retention and engagement across banking business groups.</li>
@@ -213,7 +241,7 @@
       </article>
       <article class="timeline-block">
         <div class="timeline-ico"><i class="fa fa-briefcase" aria-hidden="true"></i></div>
-        <div class="timeline-header"><h3>ETL, Reports &amp; Dashboard Delivery Lead</h3><p>November 2021 - October 2025</p></div>
+        <div class="timeline-header"><h3>ETL, Reports &amp; Dashboard Delivery Leader</h3><p>November 2021 - October 2025</p></div>
         <div class="timeline-content"><h4>Client under 77GSI: UnionBank Philippines</h4><p><strong>Delivered 100+ automated reports and dashboards and 300+ ad hoc reports across banking business groups.</strong></p>
           <details class="expandable-section"><summary>Key Responsibilities</summary><ul>
             <li><strong>Solution Design and Planning:</strong> Translate stakeholder requirements into ETL and dashboard specifications and solution architecture.</li>
@@ -462,15 +490,15 @@
       <div class="row contact-info">
         <div class="col-four tab-full">
           <div class="icon"><i class="icon-pin" aria-hidden="true"></i></div>
-          <h5>Location</h5><p>Quezon City, Philippines</p>
+          <h5>Location</h5><p style="color: lightgray ;">Quezon City, Philippines</p>
         </div>
         <div class="col-four tab-full collapse">
           <div class="icon"><i class="icon-mail" aria-hidden="true"></i></div>
-          <h5>Email Me At</h5><p><a href="mailto:josegrimaldojr@gmail.com">josegrimaldojr@gmail.com</a></p>
+          <h5>Email Me At</h5><p><a href="mailto:josegrimaldojr@gmail.com" style="color: lightgray ;" >josegrimaldojr@gmail.com</a></p>
         </div>
         <div class="col-four tab-full">
           <div class="icon"><i class="icon-phone" aria-hidden="true"></i></div>
-          <h5>Call Me At</h5><p><a href="tel:+639179354141">+63 917 935 4141</a></p>
+          <h5>Call Me At</h5><p><a href="tel:+639179354141" style="color: lightgray ;">+63 917 935 4141</a></p>
         </div>
       </div>
     </div></div>
